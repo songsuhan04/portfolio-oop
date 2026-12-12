@@ -1,0 +1,78 @@
+{
+  "projects": [
+    {
+      "title": "Callog (콜록)",
+      "badge": "팀장 · 개발 총괄",
+      "year": 2026,
+      "context": "멋쟁이사자처럼 AX-TON",
+      "summary": "혼자 사시는 어르신께 하루 한 번 안부를 묻고, 평소와 다른 신호가 보이면 가족에게 알리는 웹 서비스. 답변·음성 분석·무응답 시간을 합산해 안전/위험/심각 세 단계로 판단하고, 민감한 건강 정보는 항목별 동의와 보관 기간 자동 삭제로 다룹니다.",
+      "role": "팀 HELPO의 팀장으로서 개발을 맡아 프론트엔드(React)부터 서버리스 API, Supabase 데이터베이스·인증, Gemini 음성 분석, 웹 푸시 알림까지 서비스 대부분을 직접 구현했습니다.",
+      "tags": ["TypeScript", "React", "Supabase", "Vercel", "Gemini"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/songsuhan04/HELPO-Callog"},
+        {"label": "Live", "url": "https://help4-ax-ton.vercel.app"}
+      ]
+    },
+    {
+      "title": "football-vision",
+      "badge": "설계 단계",
+      "year": 2026,
+      "context": "개인",
+      "summary": "축구 경기 영상에서 선수를 추적해 2D 히트맵과 이동 궤적으로 시각화하고, AI가 전술을 분석하는 도구. 무거운 CV 연산(Colab GPU)과 웹 시각화(Next.js)를 JSON 파일 하나로 분리하는 구조로 설계했습니다.",
+      "tags": ["Python", "Computer Vision", "Next.js"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/songsuhan04/football-vision"}
+      ]
+    },
+    {
+      "title": "K-Shield 주니어 학습 노트",
+      "year": 2026,
+      "context": "KISEC",
+      "summary": "Linux · Windows · 네트워크 · 정보보호 개론을 정리하고, 로그 분석 · SSH 점검 · 지속성 점검 · 무결성 확인 등 Linux 보안 점검 실습 문서를 덧붙였습니다.",
+      "tags": ["Linux", "Rocky Linux", "Network", "Security"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/songsuhan04/kshield-junior-notes"}
+      ]
+    },
+    {
+      "title": "인공지능 수학 실습",
+      "year": 2022,
+      "context": "고등학교",
+      "summary": "OpenCV 이미지 처리, 공공데이터 분석, TF-IDF 추천 시스템, 경사하강법, Rasa 챗봇까지 수학이 AI에 쓰이는 과정을 코드로 따라간 기록.",
+      "tags": ["Python", "OpenCV", "Pandas", "scikit-learn"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/songsuhan04/ai-math-highschool"}
+      ]
+    },
+    {
+      "title": "Space Travel",
+      "year": 2022,
+      "context": "고등학교 · 개인",
+      "summary": "기획, 그래픽 리소스, 사운드, Android 빌드까지 혼자 완성한 Unity 2D 캐주얼 게임.",
+      "tags": ["C#", "Unity", "Android"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/songsuhan04/unity-space-travel"}
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "title": "한국외국어대학교 컴퓨터공학부",
+      "detail": "재학 중 (2학년) · 군 복무로 2년 휴학",
+      "start_year": 2023,
+      "end_year": null
+    },
+    {
+      "title": "K-Shield 주니어",
+      "detail": "한국정보보호교육센터(KISEC) · Linux, Windows, 네트워크, 정보보호 개론",
+      "start_year": 2026,
+      "end_year": 2026
+    },
+    {
+      "title": "멋쟁이사자처럼 CAMPUS AX-TON",
+      "detail": "팀 HELPO 팀장 · 독거 어르신 안부 확인 서비스 Callog 개발 총괄",
+      "start_year": 2026,
+      "end_year": 2026
+    }
+  ]
+}

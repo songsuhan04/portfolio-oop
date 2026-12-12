@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>송수한 · Portfolio</title>
+  <meta name="description" content="한국외국어대학교 컴퓨터공학부 송수한 — 시스템 소프트웨어와 보안을 공부합니다.">
+  <meta property="og:title" content="송수한 · Portfolio">
+  <meta property="og:description" content="시스템 소프트웨어와 보안을 공부하는 컴퓨터공학부 학생">
+  <meta property="og:image" content="https://github.com/songsuhan04.png">
+  <link rel="icon" href="https://github.com/songsuhan04.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f7f9;
+      --text: #16181d;
+      --muted: #5c6370;
+      --line: #e3e6eb;
+      --accent: #0b5394;
+      --accent-soft: #e8f0f9;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --surface: #171a20;
+        --text: #e8eaee;
+        --muted: #9aa1ad;
+        --line: #262a32;
+        --accent: #7fb2ea;
+        --accent-soft: #1a2636;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+    nav .brand { font-weight: 700; color: var(--text); }
+    nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; font-size: 14px; }
+    nav ul a { color: var(--muted); }
+    nav ul a:hover { color: var(--text); text-decoration: none; }
+
+    header { padding: 88px 0 56px; }
+    .hero { display: flex; gap: 28px; align-items: center; }
+    .hero img {
+      width: 104px; height: 104px; border-radius: 50%;
+      border: 1px solid var(--line); flex-shrink: 0;
+    }
+    .eyebrow { font-family: var(--mono); font-size: 13px; color: var(--accent); margin: 0 0 6px; }
+    h1 { font-size: clamp(32px, 6vw, 44px); line-height: 1.2; margin: 0; letter-spacing: -0.02em; }
+    .lead { font-size: 18px; color: var(--muted); margin: 14px 0 0; }
+    .lead strong { color: var(--text); font-weight: 600; }
+
+    section { padding: 48px 0; border-top: 1px solid var(--line); }
+    h2 {
+      font-size: 13px; font-family: var(--mono); font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--muted); margin: 0 0 24px;
+    }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .tags li {
+      font-family: var(--mono); font-size: 14px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+    }
+    .tags.small li { font-size: 12px; padding: 2px 10px; background: var(--surface); color: var(--muted); }
+
+    .interest { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 28px; }
+    .interest div { padding: 20px; border-radius: 12px; background: var(--surface); }
+    .interest h3 { margin: 0 0 4px; font-size: 17px; }
+    .interest p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .item { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .item:first-of-type { padding-top: 0; }
+    .item:last-child { border-bottom: 0; padding-bottom: 0; }
+    .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    .item h3 { margin: 0; font-size: 18px; }
+    .meta { font-size: 13px; color: var(--muted); font-family: var(--mono); }
+    .item p { margin: 6px 0 10px; color: var(--muted); }
+    .links { display: flex; gap: 16px; font-size: 14px; margin-top: 10px; }
+    .badge {
+      font-size: 11px; font-family: var(--mono); padding: 1px 8px; margin-left: 8px;
+      border-radius: 4px; border: 1px solid var(--line); color: var(--muted); vertical-align: middle;
+    }
+
+    .timeline { list-style: none; margin: 0; padding: 0; }
+    .timeline li { display: grid; grid-template-columns: 140px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .timeline li:last-child { border-bottom: 0; }
+    .timeline .when { color: var(--muted); font-family: var(--mono); font-size: 14px; }
+    .timeline strong { display: block; }
+    .timeline span { color: var(--muted); font-size: 15px; }
+
+    .contact a { font-size: 18px; font-weight: 600; }
+    footer { padding: 40px 0 56px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
+
+    @media (max-width: 600px) {
+      nav ul { gap: 14px; }
+      nav ul li.hide-sm { display: none; }
+      header { padding: 56px 0 40px; }
+      .hero { flex-direction: column; align-items: flex-start; gap: 20px; }
+      .hero img { width: 84px; height: 84px; }
+      .interest { grid-template-columns: 1fr; }
+      .timeline li { grid-template-columns: 1fr; gap: 2px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="brand" href="#">송수한</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li class="hide-sm"><a href="#activities">Activities</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header>
+      <div class="hero">
+        <img src="https://github.com/songsuhan04.png" alt="송수한 프로필 사진">
+        <div>
+          <p class="eyebrow">$ whoami</p>
+          <h1>송수한 <span style="color:var(--muted);font-weight:500">Suhan Song</span></h1>
+          <p class="lead">한국외국어대학교 <strong>컴퓨터공학부 2학년</strong>.<br>
+            <strong>시스템 소프트웨어</strong>와 <strong>보안</strong>을 공부합니다.</p>
+        </div>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="interest">
+        <div>
+          <h3>🖥️ 시스템 소프트웨어</h3>
+          <p>운영체제와 프로그램이 실제로 어떻게 동작하는지, C와 Linux로 아래 계층부터 이해하려고 합니다.</p>
+        </div>
+        <div>
+          <h3>🛡️ 보안</h3>
+          <p>K-Shield 주니어에서 OS · 네트워크 보안의 기초를 다졌고, 직접 점검해 보는 실습을 이어가고 있습니다.</p>
+        </div>
+      </div>
+      <ul class="tags">
+        <li>Python</li>
+        <li>C</li>
+        <li>Linux</li>
+        <li>Git</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Callog (콜록)<span class="badge">팀장 · 개발 총괄</span></h3>
+          <span class="meta">2026 · 멋쟁이사자처럼 AX-TON</span>
+        </div>
+        <p>혼자 사시는 어르신께 하루 한 번 안부를 묻고, 평소와 다른 신호가 보이면 가족에게 알리는 웹 서비스.
+          답변·음성 분석·무응답 시간을 합산해 안전/위험/심각 세 단계로 판단하고, 민감한 건강 정보는 항목별 동의와 보관 기간 자동 삭제로 다룹니다.</p>
+        <p>팀 HELPO의 팀장으로서 개발을 맡아 프론트엔드(React)부터 서버리스 API, Supabase 데이터베이스·인증, Gemini 음성 분석, 웹 푸시 알림까지 서비스 대부분을 직접 구현했습니다.</p>
+        <ul class="tags small">
+          <li>TypeScript</li><li>React</li><li>Supabase</li><li>Vercel</li><li>Gemini</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/songsuhan04/HELPO-Callog">GitHub →</a>
+          <a href="https://help4-ax-ton.vercel.app">Live →</a>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>football-vision<span class="badge">설계 단계</span></h3>
+          <span class="meta">2026 · 개인</span>
+        </div>
+        <p>축구 경기 영상에서 선수를 추적해 2D 히트맵과 이동 궤적으로 시각화하고, AI가 전술을 분석하는 도구.
+          무거운 CV 연산(Colab GPU)과 웹 시각화(Next.js)를 JSON 파일 하나로 분리하는 구조로 설계했습니다.</p>
+        <ul class="tags small">
+          <li>Python</li><li>Computer Vision</li><li>Next.js</li>
+        </ul>
+        <div class="links"><a href="https://github.com/songsuhan04/football-vision">GitHub →</a></div>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>K-Shield 주니어 학습 노트</h3>
+          <span class="meta">2026 · KISEC</span>
+        </div>
+        <p>Linux · Windows · 네트워크 · 정보보호 개론을 정리하고, 로그 분석 · SSH 점검 · 지속성 점검 · 무결성 확인 등 Linux 보안 점검 실습 문서를 덧붙였습니다.</p>
+        <ul class="tags small">
+          <li>Linux</li><li>Rocky Linux</li><li>Network</li><li>Security</li>
+        </ul>
+        <div class="links"><a href="https://github.com/songsuhan04/kshield-junior-notes">GitHub →</a></div>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>인공지능 수학 실습</h3>
+          <span class="meta">2022 · 고등학교</span>
+        </div>
+        <p>OpenCV 이미지 처리, 공공데이터 분석, TF-IDF 추천 시스템, 경사하강법, Rasa 챗봇까지 수학이 AI에 쓰이는 과정을 코드로 따라간 기록.</p>
+        <ul class="tags small">
+          <li>Python</li><li>OpenCV</li><li>Pandas</li><li>scikit-learn</li>
+        </ul>
+        <div class="links"><a href="https://github.com/songsuhan04/ai-math-highschool">GitHub →</a></div>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Space Travel</h3>
+          <span class="meta">2022 · 고등학교 · 개인</span>
+        </div>
+        <p>기획, 그래픽 리소스, 사운드, Android 빌드까지 혼자 완성한 Unity 2D 캐주얼 게임.</p>
+        <ul class="tags small">
+          <li>C#</li><li>Unity</li><li>Android</li>
+        </ul>
+        <div class="links"><a href="https://github.com/songsuhan04/unity-space-travel">GitHub →</a></div>
+      </article>
+    </section>
+
+    <section id="activities">
+      <h2>Education &amp; Activities</h2>
+      <ul class="timeline">
+        <li>
+          <div class="when">2023 –</div>
+          <div><strong>한국외국어대학교 컴퓨터공학부</strong><span>재학 중 (2학년) · 군 복무로 2년 휴학</span></div>
+        </li>
+        <li>
+          <div class="when">2026</div>
+          <div><strong>K-Shield 주니어</strong><span>한국정보보호교육센터(KISEC) · Linux, Windows, 네트워크, 정보보호 개론</span></div>
+        </li>
+        <li>
+          <div class="when">2026</div>
+          <div><strong>멋쟁이사자처럼 CAMPUS AX-TON</strong><span>팀 HELPO 팀장 · 독거 어르신 안부 확인 서비스 Callog 개발 총괄</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:arom1019@hufs.ac.kr">arom1019@hufs.ac.kr</a></p>
+      <p><a href="https://github.com/songsuhan04">github.com/songsuhan04</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Suhan Song · Hosted on GitHub Pages</div>
+  </footer>
+</body>
+</html>

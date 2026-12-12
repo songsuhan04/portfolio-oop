@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {
+      "title": "Callog (콜록)",
+      "year": 2026,
+      "context": "멋쟁이사자처럼 AX-TON",
+      "summary": "정상 항목",
+      "tags": ["TypeScript"]
+    },
+    {
+      "title": "   ",
+      "year": 2026,
+      "context": "개인",
+      "summary": "제목이 공백뿐인 잘못된 항목",
+      "tags": ["Python"]
+    }
+  ],
+  "activities": []
+}
